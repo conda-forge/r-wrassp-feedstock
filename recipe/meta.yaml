@@ -3,7 +3,7 @@
 
 package:
   name: r-wrassp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 29484cd79e29bb414f5aaac5726b07677d29f155d2dea920d39becba828c8a16
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
